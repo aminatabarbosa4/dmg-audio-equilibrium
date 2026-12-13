@@ -123,3 +123,4 @@ Double-click the band's gain value or use the band context menu reset entry to r
 DMG Audio Equilibrium is a product of DMG Audio. Windows, VST and VST3 are trademarks of their respective owners. Feature availability and installer contents may differ between plugin versions.
 
 <!-- m:07ce09853e -->
+
